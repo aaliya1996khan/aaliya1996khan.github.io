@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Enterprise Dashboards — Aaliya Khan</title>
+  <meta name="description" content="Case study: reducing cognitive load in a high-density enterprise analytics dashboard.">
+  <script>var t;try{t=localStorage.getItem('theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400..800&family=Grandstander:wght@700..800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="logo" href="../index.html"><span class="logo-mark">A</span>Aaliya Khan</a>
+      <nav class="nav-links">
+        <a href="../index.html#projects">Work</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#experience">Experience</a>
+        <a href="../index.html#education">Education</a>
+        <a href="../Aaliya_Khan_CV_Web.pdf" target="_blank">Résumé</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme">
+          <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="nav-cta" href="#contact">Contact</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="cs-hero">
+      <a class="back" href="../index.html#projects">← All work</a>
+      <div class="cs-top"><div>
+      <div class="tags"><span class="chip">Enterprise SaaS</span><span class="chip">Data visualization</span><span class="chip">Power BI</span></div>
+      <h1 class="display">Reducing cognitive load in <span class="accent">enterprise</span> <em>dashboards</em>.</h1>
+      <p class="lead">An account-health dashboard had all the right data, but its numbers had no names and its charts had no legends. Three design review rounds took it from functionally complete to approved for production.</p>
+      </div><div class="scene"><svg viewBox="-100 290 460 370" aria-hidden="true"><path d="M-100 550Q38 490 176 544T360 530V660H-100Z" fill="var(--tile-hill)"/><path d="M-100 620H360V660H-100Z" fill="var(--far)"/><path d="M60 620V400H200V620Z" fill="#2b45d4"/><path d="M44 400L130 330L216 400Z" fill="#ffc933"/><circle cx="130" cy="374" r="13" fill="#22304a"/><path class="w" d="M80 560V520H98V560ZM108 560V470H126V560ZM136 560V496H154V560ZM164 560V436H182V560Z"/><path d="M116 620V582H146V620Z" fill="#ff8fb8"/></svg></div></div>
+      <dl class="meta">
+        <div><dt>Role</dt><dd>UI/UX designer and design reviewer</dd></div>
+        <div><dt>Worked with</dt><dd>Design lead, developers, stakeholders</dd></div>
+        <div><dt>Tools</dt><dd>Figma, Power BI</dd></div>
+        <div><dt>Context</dt><dd>ServiceNow Data &amp; Analytics</dd></div>
+      </dl>
+      <div class="stat-row">
+        <div class="stat"><b>3 rounds</b><span>from first review to production approval</span></div>
+        <div class="stat"><b>22 → ~20</b><span>feedback items in rounds 1 and 2, then final polish</span></div>
+        <div class="stat"><b>9 → 0</b><span>headline figures labelled only “Total” or “Average”</span></div>
+        <div class="stat"><b>0 → 4</b><span>overview charts with a title and legend</span></div>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">The problem</span>
+      <div>
+        <h2 class="h2">The data was there. Its meaning wasn't.</h2>
+        <p>Account Executives and leadership used the dashboard to make decisions about account health, program adoption and customer engagement. To read it, they had to already know what each number stood for.</p>
+        <ul class="checks">
+          <li>Nine headline figures said only “Total” or “Average”, never of what</li>
+          <li>Four donut charts had no title and no legend</li>
+          <li>Notes, icons and a floating search box competed at the top of the page</li>
+          <li>Table cells packed two values together on strong red and green fills</li>
+        </ul>
+        <p class="callout">Design question: how can a leader understand an account's health at a glance, without removing any of the data?</p>
+      </div>
+      <div class="shots">
+        <figure><figcaption>The dashboard as it arrived for review</figcaption><div class="shot" tabindex="0" role="region" aria-label="The dashboard as it arrived for review"><img src="../images/dash-original.webp" width="1883" height="796" loading="lazy" alt="The original account dashboard: a crowded header, unlabelled KPI row and a table with red and green cells."></div></figure>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">Constraints and approach</span>
+      <div>
+        <h2 class="h2">Restructure, don't rebuild.</h2>
+        <p>The dashboard had to stay in Power BI, and the information in it had to stay too. That ruled out a redesign from scratch. The work focused on order, naming and grouping instead.</p>
+        <p>Each round used numbered annotations with exact specs for colour, font size and spacing. Figma mockups covered the sections that were hard to explain in words, so developers had one clear reference to build from.</p>
+        <p class="callout">Target reading order: Header → Search → Tabs → KPIs → Charts → Table</p>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">Decision 1: KPIs</span>
+      <div>
+        <h2 class="h2">Name every number.</h2>
+        <p>Figures and donuts sat in one long row, so nothing signalled what belonged together. The figures moved into a single labelled band. The charts moved below it, each with a title and legend. Paired scores, such as NPS before and after, now sit side by side under one heading.</p>
+        <p><b>Principle: proximity.</b> Items placed close together are read as a group, so position does part of the explaining.</p>
+      </div>
+      <div class="shots">
+        <figure><figcaption><b>Before:</b> “Average” of what?</figcaption><div class="shot" tabindex="0" role="region" aria-label="Before"><img src="../images/dash-kpi-before.webp" width="1600" height="148" loading="lazy" alt="Original KPI row: figures labelled only Total or Average, mixed with four donut charts that have no titles."></div></figure>
+        <figure><figcaption><b>After:</b> every figure and chart explains itself</figcaption><div class="shot" tabindex="0" role="region" aria-label="After"><img src="../images/dash-kpi-after.webp" width="1600" height="373" loading="lazy" alt="Redesigned KPI band with a name above every figure, and four titled donut charts with legends below it."></div></figure>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">Decision 2: header</span>
+      <div>
+        <h2 class="h2">Clear a path to search.</h2>
+        <p>The old header asked for attention in five places at once. Extra notes and icons were removed, links were grouped, and search became a full-width field directly above the tabs. The data-limitations note stayed, because it affects how far the numbers can be trusted.</p>
+        <p><b>Principle: signal over noise.</b> Every extra element at the top delays the first useful action.</p>
+      </div>
+      <div class="shots">
+        <figure><figcaption><b>Before:</b> instructions, icons and search compete</figcaption><div class="shot" tabindex="0" role="region" aria-label="Before"><img src="../images/dash-header-before.webp" width="1600" height="168" loading="lazy" alt="Original header with an icon, a navigation tip, a small search box, a red note and a link spread across the top."></div></figure>
+        <figure><figcaption><b>After:</b> one title, one note, one clear action</figcaption><div class="shot" tabindex="0" role="region" aria-label="After"><img src="../images/dash-header-after.webp" width="1600" height="266" loading="lazy" alt="Redesigned header with a title, one note, a full-width search field and two clear tabs."></div></figure>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">Decision 3: table</span>
+      <div>
+        <h2 class="h2">One cell, one value.</h2>
+        <p>Current results and their change over time shared a cell, on top of a strong colour fill. They became two columns. Numbers now align right so digits line up for comparison, text aligns left, and colour is kept for the change itself. The full table fits without horizontal scrolling on the dashboard.</p>
+        <p><b>Principle: selective emphasis.</b> When every cell is coloured, nothing stands out.</p>
+      </div>
+      <div class="shots">
+        <figure><figcaption><b>Before:</b> two values and a fill in every cell</figcaption><div class="shot" tabindex="0" role="region" aria-label="Before"><img src="../images/dash-table-before.webp" width="1600" height="470" loading="lazy" alt="Original table where current value and change share a cell with strong red or green fills."></div></figure>
+        <figure><figcaption><b>After:</b> values line up, and change has its own column</figcaption><div class="shot" tabindex="0" role="region" aria-label="After"><img src="../images/dash-table-after.webp" width="1600" height="462" loading="lazy" alt="Redesigned table with separate Current and Change columns, right-aligned numbers and small coloured arrows."></div></figure>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">Outcome</span>
+      <div>
+        <h2 class="h2">Approved for production after three rounds.</h2>
+        <p>Every headline figure now has a name, every overview chart has a legend, and the page follows one reading order from header to table. No data was removed to get there.</p>
+        <p><b>What wasn't measured:</b> there is no usage data for this project, so any gain in reading speed is still unproven.</p>
+      </div>
+    </section>
+
+    <section class="cs-block">
+      <span class="label">Reflection</span>
+      <div>
+        <h2 class="h2">What a next version would test.</h2>
+        <p>The largest improvements came from naming, grouping and alignment, not from new visuals. The next step would be a short test with Account Executives: show each version, ask which account needs attention first, then compare time and accuracy.</p>
+        <p class="fine">Company names, account numbers and figures in these images are sample data. The dashboard name and internal labels were changed to respect confidentiality.</p>
+      </div>
+    </section>
+  </main>
+  <footer class="footer-card" id="contact">
+    <h2 class="display">Have a complex product? Let's talk.</h2>
+    <div class="actions">
+      <a class="btn btn-solid-inv" href="mailto:khanaaliya.049@gmail.com">Email me</a>
+      <a class="btn btn-ghost-inv" href="../index.html#projects">More projects</a>
+    </div>
+    <div class="footer-bottom">
+      <div>
+        <span class="logo"><span class="logo-mark">A</span>Aaliya Khan</span>
+        <div class="socials">
+          <a href="https://www.linkedin.com/in/aaliya-khan-128857119/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://www.behance.net/aaliyakhan7" target="_blank" rel="noopener">Behance</a>
+        </div>
+      </div>
+      <span class="copy">© 2026 Aaliya Khan</span>
+    </div>
+  </footer>
+  <script src="../script.js"></script>
+</body>
+</html>
